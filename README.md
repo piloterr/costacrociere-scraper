@@ -8,13 +8,13 @@
 
 The **Piloterr Costa Cruises Scraper API** lets you extract public data from Costa Cruises as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **Costa Crociere Search API** — Search Costa Crociere sailings for one market.
+- **Costa Crociere Search API** — Costa Crociere search API: sailings in one market such as Italy, France, the UK or the US, with ship, dates, ports and per-person price in local currency.
 
 Use it for price tracking, review and reputation monitoring, local market research or logistics tracking.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Costa Crociere Search API](#costa-crociere-search-api) | `/v2/costacrociere/search` | 100 | Search Costa Crociere sailings for one market. A port keyword prefers the embark port. Each sailing includes the ship, dates, ports, and the public per-person price in that market's currency. |
+| [Costa Crociere Search API](#costa-crociere-search-api) | `/v2/costacrociere/search` | 100 | Costa Crociere search API |
 
 ## Table of contents
 
@@ -44,7 +44,7 @@ pip install requests        # Python
 
 ## Costa Crociere Search API
 
-Search Costa Crociere sailings for one market. A port keyword prefers the embark port. Each sailing includes the ship, dates, ports, and the public per-person price in that market's currency.
+Costa Crociere search API: sailings in one market such as Italy, France, the UK or the US, with ship, dates, ports and per-person price in local currency.
 
 `GET | POST https://api.piloterr.com/v2/costacrociere/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
